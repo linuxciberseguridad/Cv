@@ -1,4 +1,4 @@
-# 👋 Hola, soy Bryan Josué Cárcamo
+9# 👋 Hola, soy Bryan Josué Cárcamo
 ### 🧠 Especialista en Ciberseguridad y Análisis de Sistemas
 
 Soy profesional en **ciberseguridad, pentesting y análisis de infraestructura tecnológica**.  
